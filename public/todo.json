@@ -1,0 +1,5 @@
+[
+    { "Status": true, "Thing": "111", "Editing": false },
+    { "Status": false, "Thing": "222", "Editing": false },
+    { "Status": false, "Thing": "333", "Editing": false }
+  ]

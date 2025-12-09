@@ -1,0 +1,1 @@
+import{Da as n,Wa as c,Xa as o,lb as a}from"./chunk-TO6GVZXE.js";var i=class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["app-account"]],decls:2,vars:0,template:function(t,m){t&1&&(c(0,"p"),a(1,"account works!"),o())},encapsulation:2})};export{i as Account};
